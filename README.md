@@ -14,3 +14,4 @@ All this text goes into meaning_extractor.py, which breaks it into chunks and us
 These chunks go to summarizer.py, which uses a transformer model to turn them into short, easy explanations.
 
 Finally, main.py displays three cards: a direct answer, real-world examples, and key analysis, plus a list of reference links.
+<img width="1902" height="844" alt="Screenshot 2025-12-02 210117" src="https://github.com/user-attachments/assets/8fa19663-4c69-4309-8fdc-9099844c5a78" />
